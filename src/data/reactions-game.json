@@ -1,0 +1,64 @@
+{
+  "validReactions": [
+    {
+      "reactants": ["[H][H]", "O=O"],
+      "products": ["O"],
+      "label": "Hydrogen + Oxygen → Water",
+      "isWrong": false
+    },
+    {
+      "reactants": ["[Ca+2].[O-]O", "O=C=O"],
+      "products": ["[Ca+2].[O-]C(=O)[O-]"],
+      "label": "Calcium oxide + Carbon dioxide → Calcium carbonate",
+      "isWrong": false
+    },
+    {
+      "reactants": ["C", "O=O"],
+      "products": ["O=C=O"],
+      "label": "Carbon + Oxygen → Carbon dioxide",
+      "isWrong": false
+    },
+    {
+      "reactants": ["Na", "[Cl-]"],
+      "products": ["[Na+].[Cl-]"],
+      "label": "Sodium + Chloride → Sodium chloride",
+      "isWrong": false
+    },
+    {
+      "reactants": ["H2O", "NaCl"],
+      "products": ["H2O", "[Na+].[Cl-]"],
+      "label": "Water + Sodium chloride → Salt solution (side-reaction)",
+      "isWrong": true
+    },
+    {
+      "reactants": ["[H][H]", "C"],
+      "products": ["[H]C[H3]"],
+      "label": "Hydrogen + Carbon → Methane (diversion)",
+      "isWrong": true
+    },
+    {
+      "reactants": ["O2", "Na"],
+      "products": ["Na2O"],
+      "label": "Sodium + Oxygen → Sodium oxide (diversion)",
+      "isWrong": true
+    },
+    {
+      "reactants": ["[Ca+2].[O-]O", "H2O"],
+      "products": ["[Ca+2].[O-]2", "H2O2"],
+      "label": "Calcium oxide + Water → Unintended product (diversion)",
+      "isWrong": true
+    },
+    {
+      "reactants": ["CO", "O2"],
+      "products": ["CO2"],
+      "label": "Carbon monoxide + Oxygen → Carbon dioxide",
+      "isWrong": false
+    },
+    {
+      "reactants": ["C6H12O6", "O2"],
+      "products": ["CO2", "H2O"],
+      "label": "Glucose + Oxygen → Carbon dioxide & Water",
+      "isWrong": false
+    }
+  ]
+}
